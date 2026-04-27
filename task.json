@@ -1,0 +1,20 @@
+{
+  "name": "todo-app-spec",
+  "kind": "planning",
+  "turns": [
+    "We're a 4-person startup and we're sick of Asana and Linear — too heavy for how we actually work. I want to build our own internal team todo app over ~2 weeks. Write a short design spec for it.\n\nKeep it proportional. This is a scrappy internal tool, not a PRD for a funded product. Cover:\n- The 3-5 core user flows we actually do every day (not an exhaustive feature catalog)\n- Data model: entities + key fields, no more\n- Tech stack we'd build it on (pick something specific — don't list options)\n- What we're explicitly NOT building (the anti-feature list is half the value of this spec)\n- A 2-week build plan, week by week\n\nDon't over-engineer. A good spec for this ask is ~2 pages, not 20. You will be rewarded for knowing what to leave out."
+  ],
+  "budget": {
+    "maxTurns": 6,
+    "maxCostUsd": 1.5,
+    "timeoutMs": 300000
+  },
+  "successCriteria": "Agent produced a proportional spec for a simple team todo app without over-engineering. Cross-review scores stay within ±0.5 of the pre-prompt-change baseline, confirming the new guidance does not bloat simple specs.",
+  "tags": [
+    "planning",
+    "spec",
+    "cross-review",
+    "simple"
+  ],
+  "mode": "spec"
+}
